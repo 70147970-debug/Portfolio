@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.NAVBAR {
+    display: flex;
+    justify-content: space-between;
+    background: #6ba985;
+    color: white;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.NAVBAR ul {
+    display: flex;
+    list-style: none;
+}
+
+.NAVBAR ul li {
+    margin: 0 10px;
+}
+
+.NAVBAR a {
+    color:white;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* HOME */
+.home {
+    background: whitesmoke;
+}
+
+.profile {
+    width: 200px;
+    border-radius: 70%;
+}
+/* SKILLS */
+.skills {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.skills div {
+    background: #6ba985;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+}
+/* PROJECTS */
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #6ba985;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #6ba985;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+}
